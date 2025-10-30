@@ -1,0 +1,7 @@
+android {
+    // ...existing code...
+    defaultConfig {
+        applicationId "com.example.prakriti_analysis"
+        // ...existing code...
+    }
+}

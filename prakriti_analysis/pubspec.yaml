@@ -1,0 +1,26 @@
+name: prakriti_analysis
+description: A Flutter application for analyzing Prakriti (body constitution) based on Ayurvedic principles.
+
+publish_to: 'none' 
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.12.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  shared_preferences: ^2.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/  # Add your image assets here if any
+    - assets/fonts/   # Add your font assets here if any
